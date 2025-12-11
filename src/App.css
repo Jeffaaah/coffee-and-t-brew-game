@@ -1,94 +1,117 @@
 * {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
 body {
-  font-family: 'Courier New', monospace;
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-  min-height: 100vh;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  padding: 20px;
+    font-family: 'Courier New', monospace;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
 }
 
 .app {
-  width: 100%;
-  max-width: 700px;
+    width: 100%;
+    max-width: 700px;
 }
 
 .game-container {
-  background: white;
-  border-radius: 12px;
-  padding: 24px;
-  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    background: white;
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
 }
 
 h1 {
-  text-align: center;
-  color: #2c3e50;
-  margin-bottom: 8px;
-  font-size: 28px;
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 8px;
+    font-size: 28px;
 }
 
 .subtitle {
-  text-align: center;
-  color: #7f8c8d;
-  margin-bottom: 20px;
-  font-size: 14px;
+    text-align: center;
+    color: #7f8c8d;
+    margin-bottom: 20px;
+    font-size: 14px;
 }
 
 canvas {
-  display: block;
-  width: 100%;
-  border: 3px solid #34495e;
-  border-radius: 8px;
-  background: #f5e6d3;
-  image-rendering: pixelated;
-  image-rendering: crisp-edges;
+    display: block;
+    width: 100%;
+    border: 3px solid #34495e;
+    border-radius: 8px;
+    background: #f5e6d3;
+    image-rendering: pixelated;
+    image-rendering: crisp-edges;
 }
 
 .instructions {
-  margin-top: 20px;
-  padding: 16px;
-  background: #f8f9fa;
-  border-radius: 8px;
-  border-left: 4px solid #667eea;
+    margin-top: 20px;
+    padding: 16px;
+    background: #f8f9fa;
+    border-radius: 8px;
+    border-left: 4px solid #667eea;
 }
 
 .instructions h3 {
-  color: #2c3e50;
-  margin-bottom: 12px;
-  font-size: 16px;
+    color: #2c3e50;
+    margin-bottom: 12px;
+    font-size: 16px;
 }
 
 .instruction-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 12px;
-  margin-bottom: 12px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-bottom: 12px;
 }
 
 .instruction-grid div {
-  padding: 8px;
-  background: white;
-  border-radius: 4px;
-  font-size: 13px;
-  line-height: 1.5;
+    padding: 8px;
+    background: white;
+    border-radius: 4px;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.recipes {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
 }
 
 .recipe {
-  padding: 8px;
-  background: #e8f5e9;
-  border-radius: 4px;
-  font-size: 13px;
-  color: #2e7d32;
-  border: 1px solid #4caf50;
+    padding: 10px;
+    border-radius: 4px;
+    font-size: 12px;
+    line-height: 1.6;
+    border: 2px solid;
+}
+
+.recipe.espresso {
+    background: #f5e6d3;
+    color: #2e1810;
+    border-color: #8b4513;
+}
+
+.recipe.tea {
+    background: #e8f5e9;
+    color: #2e7d32;
+    border-color: #4caf50;
+}
+
+.recipe.cappuccino {
+    background: #fff3e0;
+    color: #5d4037;
+    border-color: #d2691e;
 }
 
 strong {
-  color: #2c3e50;
-  font-weight: bold;
+    color: #2c3e50;
+    font-weight: bold;
 }
